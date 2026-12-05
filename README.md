@@ -357,6 +357,9 @@ protocol websockets
 - Add the error controlling in load settings part. Also cleaned the code littlebit.
 
 
+## version 134
+- Small test. I update the pythonserver ip address to static. Server is dropping itself sometime so investigating the issue
+
 ## Spells (removed, With iot devices it is not good idea to use systemcctl )
 sudo systemctl daemon-reload
 sudo systemctl restart flaskserver.service

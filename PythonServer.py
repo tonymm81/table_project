@@ -41,7 +41,8 @@ logger.addHandler(file_handler)
 
 
 BeforeCompare = {}
-ipv4 = os.popen('ip addr show wlan0 | grep "\<inet\>" | awk \'{ print $2 }\' | awk -F "/" \'{ print $1 }\'').read().strip() # this how we take broker ip address in beging of program-
+ipv4 = "192.168.68.201"
+#ipv4 = os.popen('ip addr show wlan0 | grep "\<inet\>" | awk \'{ print $2 }\' | awk -F "/" \'{ print $1 }\'').read().strip() # this how we take broker ip address in beging of program-
 devicesInServer = broadlink.discover(timeout=5, local_ip_address=ipv4)# lets check devices list 
 
 def db_load_devices(): # this can be deleted
